@@ -1,8 +1,8 @@
-# BiteSwipe Privacy Policy
+# Grubrr Privacy Policy
 
 **Effective Date:** November 6, 2026
 
-This Privacy Policy describes how BiteSwipe ("we," "us," or "our") collects, uses, and shares information about you when you use the BiteSwipe mobile application (the "App"). By using the App, you agree to the practices described in this policy.
+This Privacy Policy describes how Grubrr ("we," "us," or "our") collects, uses, and shares information about you when you use the Grubrr mobile application (the "App"). By using the App, you agree to the practices described in this policy.
 
 ---
 
@@ -153,7 +153,7 @@ To exercise any of the above rights, contact us at tthayer16@gmail.com.
 
 ## 8. Children's Privacy
 
-BiteSwipe is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe we have inadvertently collected such information, please contact us immediately at tthayer16@gmail.com and we will delete it promptly.
+Grubrr is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe we have inadvertently collected such information, please contact us immediately at tthayer16@gmail.com and we will delete it promptly.
 
 ---
 
@@ -167,7 +167,7 @@ We may update this Privacy Policy from time to time. When we do, we will update 
 
 If you have questions, requests, or concerns about this Privacy Policy, please contact:
 
-**BiteSwipe**  
+**Grubrr**  
 Email: tthayer16@gmail.com  
 Michigan, United States
 

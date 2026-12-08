@@ -1,9 +1,9 @@
-# BiteSwipe Terms of Service
+# Grubrr Terms of Service
 
 **Effective Date:** November 6, 2026  
 **Last Updated:** November 6, 2026
 
-Please read these Terms of Service ("Terms") carefully before using the BiteSwipe mobile application (the "App") operated by BiteSwipe ("we," "us," or "our").
+Please read these Terms of Service ("Terms") carefully before using the Grubrr mobile application (the "App") operated by Grubrr ("we," "us," or "our").
 
 ---
 
@@ -17,7 +17,7 @@ We may update these Terms at any time. We will notify you of material changes vi
 
 ## 2. Description of Service
 
-BiteSwipe is a group restaurant discovery application that allows users to:
+Grubrr is a group restaurant discovery application that allows users to:
 - Create or join groups with other users.
 - Swipe yes or no on restaurant cards sourced from the Google Maps Places API.
 - Receive "match" notifications when group members mutually swipe yes on the same restaurant.
@@ -25,7 +25,7 @@ BiteSwipe is a group restaurant discovery application that allows users to:
 
 The App is available in two tiers:
 - **Free Tier:** Full core functionality with periodic **Sponsored** restaurant cards displayed between organic swipes.
-- **Paid Tier (BiteSwipe Premium):** Ad-free experience via a monthly subscription.
+- **Paid Tier (Grubrr Premium):** Ad-free experience via a monthly subscription.
 
 We reserve the right to modify, suspend, or discontinue any feature of the App at any time with reasonable notice.
 
@@ -83,10 +83,10 @@ This disclosure is made in compliance with the U.S. Federal Trade Commission (FT
 
 ---
 
-## 6. Subscription Terms (BiteSwipe Premium)
+## 6. Subscription Terms (Grubrr Premium)
 
 ### 6.1 Subscription
-BiteSwipe Premium is a **monthly auto-renewing subscription** offered through the Google Play Store. By subscribing, you authorize Google Play to charge your payment method on a recurring monthly basis until you cancel.
+Grubrr Premium is a **monthly auto-renewing subscription** offered through the Google Play Store. By subscribing, you authorize Google Play to charge your payment method on a recurring monthly basis until you cancel.
 
 ### 6.2 Pricing
 Current subscription pricing is displayed in the App and the Google Play Store listing. We may change pricing with at least 30 days' notice before your next billing cycle. Continued subscription after the effective date of a price change constitutes acceptance.
@@ -108,7 +108,7 @@ We reserve the right to modify, limit, or discontinue Premium features. If we ma
 ## 7. Intellectual Property
 
 ### 7.1 Our Property
-The App, including its source code, design, graphics, logo, text, and all content we create, is owned by BiteSwipe or its licensors and is protected by copyright, trademark, and other intellectual property laws. These Terms do not grant you any rights to our intellectual property except the limited license described below.
+The App, including its source code, design, graphics, logo, text, and all content we create, is owned by Grubrr or its licensors and is protected by copyright, trademark, and other intellectual property laws. These Terms do not grant you any rights to our intellectual property except the limited license described below.
 
 ### 7.2 License to You
 Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, revocable license to download and use the App on your Android device for personal, non-commercial purposes.
@@ -145,7 +145,7 @@ Restaurant recommendations made through the App are based on mutual swipe matchi
 
 ## 10. Limitation of Liability
 
-**TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, BITESWIPE AND ITS OWNER, OFFICERS, AGENTS, AND SUCCESSORS SHALL NOT BE LIABLE FOR:**
+**TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, GRUBRR AND ITS OWNER, OFFICERS, AGENTS, AND SUCCESSORS SHALL NOT BE LIABLE FOR:**
 
 - **ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, PUNITIVE, OR EXEMPLARY DAMAGES**, including but not limited to loss of profits, data, goodwill, or other intangible losses.
 - **DAMAGES ARISING FROM:** your use or inability to use the App; unauthorized access to your account; any third-party conduct on the App; or any restaurant experience you have based on App recommendations.
@@ -160,7 +160,7 @@ Nothing in these Terms limits liability for death or personal injury caused by n
 
 ## 11. Indemnification
 
-You agree to indemnify, defend, and hold harmless BiteSwipe and its owner, officers, agents, and successors from any claims, damages, losses, liabilities, costs, and expenses (including reasonable attorney's fees) arising out of or related to: (a) your use of the App; (b) your violation of these Terms; (c) your violation of any third-party rights; or (d) any content you submit to the App.
+You agree to indemnify, defend, and hold harmless Grubrr and its owner, officers, agents, and successors from any claims, damages, losses, liabilities, costs, and expenses (including reasonable attorney's fees) arising out of or related to: (a) your use of the App; (b) your violation of these Terms; (c) your violation of any third-party rights; or (d) any content you submit to the App.
 
 ---
 
@@ -190,7 +190,7 @@ We may suspend or terminate your access to the App at any time, with or without 
 
 ## 14. Miscellaneous
 
-- **Entire Agreement:** These Terms and the Privacy Policy constitute the entire agreement between you and BiteSwipe regarding the App and supersede any prior agreements.
+- **Entire Agreement:** These Terms and the Privacy Policy constitute the entire agreement between you and Grubrr regarding the App and supersede any prior agreements.
 - **Severability:** If any provision of these Terms is found unenforceable, the remaining provisions will continue in full force.
 - **No Waiver:** Our failure to enforce any provision of these Terms is not a waiver of our right to do so in the future.
 - **Assignment:** We may assign these Terms without restriction. You may not assign your rights or obligations without our written consent.
@@ -202,7 +202,7 @@ We may suspend or terminate your access to the App at any time, with or without 
 
 For questions, concerns, or requests related to these Terms:
 
-**BiteSwipe**  
+**Grubrr**  
 Email: tthayer16@gmail.com  
 Michigan, United States
 
